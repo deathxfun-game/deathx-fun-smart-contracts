@@ -1,0 +1,6 @@
+{
+  "network": "bscTestnet",
+  "chainId": "97",
+  "contractAddress": "0xfC8177969c8b7dbAad5f429f30C6117eEc26E91f",
+  "deployer": "0x5171A7652fd11c1e6cB04aBec8ae8c434d274CD0"
+}

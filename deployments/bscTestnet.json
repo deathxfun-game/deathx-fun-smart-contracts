@@ -1,0 +1,14 @@
+{
+  "network": "bscTestnet",
+  "chainId": "97",
+  "contractAddress": "0x04487395370361e263288D6C8f83E07450Ab0430",
+  "deployer": "0x5171A7652fd11c1e6cB04aBec8ae8c434d274CD0",
+  "messagePrefix": "DeathFunBSC",
+  "deployedAt": "2025-08-13T12:00:02.541Z",
+  "blockNumber": 61667143,
+  "txHash": "0xfdeff9918786bc3957efbceb888803a55caf10734ceec6c54c81ade412a90a55",
+  "implementationAddress": "0xbda4673da1A233341107855C7BA29660bF26D12A",
+  "upgradedAt": "2025-08-15T03:06:53.202Z",
+  "upgradeBlockNumber": 61851838,
+  "upgrader": "0x5171A7652fd11c1e6cB04aBec8ae8c434d274CD0"
+}

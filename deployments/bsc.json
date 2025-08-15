@@ -1,0 +1,12 @@
+{
+  "network": "bsc",
+  "chainId": "56",
+  "contractAddress": "0x49F1dAE1123cA6f8aA1B7219643b447ad9FA9845",
+  "deployer": "0xf7340014080Cdf854BABCD8B9D1c3195575068F5",
+  "messagePrefix": "DeathFunBSC",
+  "dxfTokenAddress": "0x87CeDA27b4dD43a1daBa6877c4b7AeCA449aC49d",
+  "dxfBuyBackAddress": "0xEf661d91b886EC510e7A634438e14bbe0BF2e1D9",
+  "deployedAt": "2025-08-15T03:52:56.249Z",
+  "blockNumber": 57642477,
+  "txHash": "0xe85d0c98d8a70dd164ef8a523e69e7f371126dcb69946843b19462f2b48c8338"
+}

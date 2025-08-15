@@ -1,0 +1,16 @@
+{
+  "network": "bsc",
+  "chainId": "56",
+  "contractAddress": "0x87CeDA27b4dD43a1daBa6877c4b7AeCA449aC49d",
+  "deployer": "0xf7340014080Cdf854BABCD8B9D1c3195575068F5",
+  "owner": "0xf7340014080Cdf854BABCD8B9D1c3195575068F5",
+  "name": "DeathXFun",
+  "symbol": "DXF",
+  "decimals": "18",
+  "initialSupply": "0",
+  "maxSupply": "1000000000",
+  "deployedAt": "2025-08-15T03:44:01.564Z",
+  "blockNumber": 57641765,
+  "txHash": "0x0f86db7b9467670018d271abc0f3f0552bd5c7eb4edc22f042468f77b290c9c3",
+  "version": "1.0.0"
+}

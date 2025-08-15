@@ -1,0 +1,12 @@
+{
+  "network": "bsc",
+  "chainId": "56",
+  "contractAddress": "0xEf661d91b886EC510e7A634438e14bbe0BF2e1D9",
+  "deployer": "0xf7340014080Cdf854BABCD8B9D1c3195575068F5",
+  "recipient": "0xf7340014080Cdf854BABCD8B9D1c3195575068F5",
+  "router": "0xd9C500DfF816a1Da21A48A732d3498Bf09dc9AEB",
+  "batchAmount": "0.1",
+  "deployedAt": "2025-08-15T03:50:41.402Z",
+  "blockNumber": 57642298,
+  "txHash": "0x300ecec80ea8c4e1e7fa0dd3b4a800203be5b9e319b2f2bd3d3627cd3faad104"
+}

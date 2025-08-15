@@ -1,0 +1,12 @@
+{
+  "network": "bscTestnet",
+  "chainId": "97",
+  "contractAddress": "0x540f7835d4B497CA5753605A6cFA020060D713f1",
+  "deployer": "0x5171A7652fd11c1e6cB04aBec8ae8c434d274CD0",
+  "recipient": "0x04487395370361e263288D6C8f83E07450Ab0430",
+  "router": "0x87FD5305E6a40F378da124864B2D479c2028BD86",
+  "batchAmount": "0.1",
+  "deployedAt": "2025-08-15T02:38:46.039Z",
+  "blockNumber": 61849604,
+  "txHash": "0x390c7e58f13ad5ccf5f6d3ed15ce5c4b8b5076253d701872de119da600cc2156"
+}
